@@ -1,0 +1,379 @@
+<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Noor Mustafa Arammah | Projects</title>
+
+<style>
+  html, body { height: 100%; }
+
+  body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#0b2c4d;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(11,44,77,0.08), transparent 40%),
+      radial-gradient(circle at 80% 30%, rgba(19,74,128,0.08), transparent 45%),
+      radial-gradient(circle at 30% 80%, rgba(11,44,77,0.06), transparent 40%),
+      #eaf4ff;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+
+  header{
+    background:#0b2c4d;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header h2{ color:#fff; margin:0; font-weight:600; }
+
+  nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:500;
+  }
+  nav a:hover{ text-decoration:underline; }
+  nav a.active{ text-decoration: underline; font-weight:700; }
+
+  main{ flex:1; padding:30px 18px; }
+  .container{ max-width: 980px; margin:0 auto; }
+
+  .page-title{
+    margin: 0 0 8px;
+    font-size: 32px;
+  }
+  .page-subtitle{
+    margin: 0 0 22px;
+    color:#2c4f7c;
+    line-height:1.6;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 900px){
+    .grid{ grid-template-columns: 1fr 1fr; }
+  }
+
+  .card{
+    background: rgba(255,255,255,0.85);
+    border: 1px solid rgba(11,44,77,0.12);
+    border-radius: 12px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 6px 18px rgba(11,44,77,0.06);
+  }
+
+  .card h3{
+    margin: 0 0 8px;
+    font-size: 18px;
+    line-height:1.3;
+  }
+
+  .meta{
+    margin: 0 0 10px;
+    color:#2c4f7c;
+    font-size: 14px;
+  }
+
+  .desc{
+    margin: 0 0 12px;
+    color:#173a5c;
+    line-height: 1.6;
+    font-size: 14.5px;
+  }
+
+  .section-title{
+    margin: 12px 0 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color:#0b2c4d;
+  }
+
+  ul{
+    margin: 6px 0 0 18px;
+    padding:0;
+    color:#173a5c;
+    line-height:1.55;
+    font-size: 14px;
+  }
+
+  .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top: 12px;
+  }
+  .tag{
+    background: rgba(19,74,128,0.10);
+    border: 1px solid rgba(19,74,128,0.18);
+    color:#0b2c4d;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12.5px;
+  }
+
+  .links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top: 12px;
+  }
+  .btn{
+    display:inline-block;
+    padding: 9px 12px;
+    border-radius: 8px;
+    background:#134a80;
+    color:#fff;
+    text-decoration:none;
+    font-size: 13.5px;
+    border: 1px solid #134a80;
+  }
+  .btn:hover{ background:#0b2c4d; border-color:#0b2c4d; }
+
+  .btn.outline{
+    background: transparent;
+    color:#134a80;
+  }
+  .btn.outline:hover{
+    background: rgba(19,74,128,0.10);
+    border-color:#0b2c4d;
+    color:#0b2c4d;
+  }
+
+  footer{
+    background:#0b2c4d;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-size:14px;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Noor Mustafa Arammah</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a class="active" href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="coursework.html">Coursework</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <h1 class="page-title">Projects</h1>
+    <p class="page-subtitle">
+      A selection of academic and technical work demonstrating experience in programming, databases,
+      networking, systems, and software design.
+    </p>
+
+    <div class="grid">
+
+      <!-- 1) Employee Management System -->
+      <article class="card">
+        <h3>Employee Management System (Set-Based Implementation)</h3>
+        <p class="desc">
+          Developed a console-based Employee Management System using Java and HashSet to manage employees across
+          two projects. Implemented set operations including union, intersection, and difference to analyze project assignments.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1tNl5mgIy4llVIOAP3b7F7fV4hVbTUvJf/view?usp=sharing" target="_blank" rel="noopener">Report</a>
+          <a class="btn outline" href="https://github.com/Nooralrammah/employee-management-system" target="_blank" rel="noopener">Code</a>
+        </div>
+
+        <div class="section-title">Key Features</div>
+        <ul>
+          <li>Add and remove employees from Project A and B</li>
+          <li>Find employees working in both projects (intersection)</li>
+          <li>Display employees in either project (union)</li>
+          <li>Show employees exclusive to one project (difference)</li>
+          <li>Validate employee membership across projects</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">HashSet</span>
+          <span class="tag">Data Structures</span>
+          <span class="tag">Set Operations</span>
+        </div>
+      </article>
+
+      <!-- 2) Secure WAN PPP & CHAP -->
+      <article class="card">
+        <h3>Secure WAN Configuration with PPP &amp; CHAP Authentication</h3>
+        <p class="desc">
+          Designed and configured a WAN connection using PPP with CHAP authentication to ensure secure router-to-router
+          communication. Implemented DHCP for automatic IP address allocation and DNS services for domain name resolution using Cisco Packet Tracer.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/116fm30gKPYtfcTFdtDMpQdmwX0Bq0Amz/view?usp=sharing" target="_blank" rel="noopener">Project Link</a>
+           <a class="btn" href="https://drive.google.com/file/d/14ZEtzLMtlU-XmOEymAbqNTRSGipfsZ9B/view?usp=sharing" target="_blank" rel="noopener">Report Link</a>
+        </div>
+
+        <div class="section-title">Key Features</div>
+        <ul>
+          <li>Configured PPP encapsulation</li>
+          <li>Implemented CHAP authentication between routers</li>
+          <li>Configured DHCP server for dynamic IP assignment</li>
+          <li>Implemented DNS service configuration</li>
+          <li>Verified connectivity using simulation tools</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">Cisco Packet Tracer</span>
+          <span class="tag">PPP</span>
+          <span class="tag">CHAP</span>
+          <span class="tag">DHCP</span>
+          <span class="tag">DNS</span>
+          <span class="tag">Routing</span>
+        </div>
+      </article>
+
+      <!-- 3) Adventure Awaits -->
+      <article class="card">
+        <h3>Adventure Awaits – Travel Website</h3>
+        <p class="desc">
+          Designed and developed a multi-page responsive website featuring navigation, embedded media, and interactive components.
+          Implemented structured layout using semantic HTML, external CSS styling, and JavaScript integration.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1Posj6bYdXUYgsPON2RyoMeH_p3DuTeNa/view?usp=sharing" target="_blank" rel="noopener">Download ZIP</a>
+        </div>
+
+        <div class="section-title">Key Features</div>
+        <ul>
+          <li>Multi-page navigation (Home, Blog, Destinations, Register)</li>
+          <li>Embedded video content</li>
+          <li>External CSS styling</li>
+          <li>Interactive JavaScript functionality</li>
+          <li>Contact and social media integration</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive Design</span>
+        </div>
+      </article>
+
+      <!-- 4) Glowify -->
+      <article class="card">
+        <h3>Glowify – Skincare &amp; Beauty E-Commerce Web Application</h3>
+        <p class="desc">
+          Developed a full-featured e-commerce web application using ASP.NET WebForms and C#.
+          The platform simulates a real online shopping experience including product browsing, authentication,
+          and session-based cart management.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1Gi1LPxYo8YUVQq-3rQNdbGrPfz3codRX/view?usp=sharing" target="_blank" rel="noopener">Download ZIP</a>
+          <a class="btn" href="https://docs.google.com/document/d/14UXv1Au_1FoQwiS9BkzU5wqlM4zqfGHW/edit?usp=sharing&ouid=111316620069410413515&rtpof=true&sd=true" target="_blank" rel="noopener">Report Link</a>
+
+        </div>
+
+        <div class="section-title">Key Features</div>
+        <ul>
+          <li>Product catalog with detailed product pages</li>
+          <li>User registration and login authentication system</li>
+          <li>Session-based shopping cart functionality</li>
+          <li>Add/remove cart items</li>
+          <li>Full frontend-backend integration (.aspx + .aspx.cs)</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">ASP.NET WebForms</span>
+          <span class="tag">C#</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Session Management</span>
+          <span class="tag">Visual Studio</span>
+        </div>
+      </article>
+
+      <!-- 5) DDR4 vs DDR5 -->
+      <article class="card">
+        <h3>DDR4 vs DDR5 Performance &amp; Architecture Analysis</h3>
+        <p class="desc">
+          Conducted a technical comparison between DDR4 and DDR5 memory architectures, analyzing bandwidth,
+          power efficiency, reliability features, and benchmark performance. Evaluated innovations including dual-channel design,
+          on-die ECC, PMIC integration, and bank-group parallelism.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1NUGQRJi2BJpZs1MEzPxYj5sab5hHLQzU/view?usp=sharing" target="_blank" rel="noopener">Project Link</a>
+        </div>
+
+        <div class="section-title">Key Findings</div>
+        <ul>
+          <li>Up to 140% performance improvement in high-concurrency workloads</li>
+          <li>18.7% power reduction at 1.1V operating voltage</li>
+          <li>Improved parallelism with increased bank groups and prefetch (16n vs 8n)</li>
+          <li>Integrated ECC and PMIC for enhanced reliability</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">Memory Architecture</span>
+          <span class="tag">DRAM</span>
+          <span class="tag">Performance Analysis</span>
+          <span class="tag">Power Efficiency</span>
+          <span class="tag">Benchmarking</span>
+        </div>
+      </article>
+
+      <!-- 6) Smart Pharmacy (Design Case Study) -->
+      <article class="card">
+        <h3>Smart Pharmacy Management System – System Design Case Study</h3>
+        <p class="desc">
+          Designed a comprehensive pharmacy management system including functional and non-functional requirements,
+          UML diagrams, and system sequence diagrams. Modeled workflows for prescription validation, billing, inventory management,
+          and role-based access control.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="https://drive.google.com/file/d/1lUpLBmH2PRpUgi-3xK2vtBSd4pzDSfep/view?usp=sharing" target="_blank" rel="noopener">Video Presentation</a>
+        </div>
+
+        <div class="section-title">Key Contributions</div>
+        <ul>
+          <li>Defined system scope and requirements</li>
+          <li>Designed Use Case, Class, and Sequence Diagrams</li>
+          <li>Applied component-based architecture principles</li>
+          <li>Performed risk analysis and SDLC model comparison</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">Software Architecture</span>
+          <span class="tag">Requirements Engineering</span>
+          <span class="tag">UML</span>
+          <span class="tag">System Design</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  © 2026 Noor Mustafa Arammah | Computer Science Portfolio
+</footer>
+
+</body>
+</html>
